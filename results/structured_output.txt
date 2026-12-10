@@ -1,0 +1,150 @@
+# Structured - model gemini-3.5-flash-lite
+
+
+## Q1 (run 1) - Which clothing categories and products performed best, and how did category performance change between the two most recent years?
+
+### 1. Executive summary
+Analysis of the 2024–2025 fashion dataset reveals a total revenue of $1,165,405.26 across 23,500 units sold over 1,440 records, maintaining an average customer rating of 4.05. Jeans and Outerwear drove the highest overall revenues, while Tops led in unit volume. Category performance shifted significantly between 2024 and 2025, marked by a surge in growth-oriented sectors like Accessories and Outerwear, alongside declines in traditional staples like Trousers and Jeans. 
+
+### 2. Top-performing clothing categories
+Overall revenue and volume leaders were heavily concentrated in lower-body and layering segments:
+* **Jeans:** Generated the highest revenue at $227,504.49 (19.5% revenue share) with 3,654 units sold and an average rating of 3.90.
+* **Outerwear:** Achieved $210,610.98 in revenue (18.1% share) across 1,646 units, maintaining a 4.08 average rating.
+* **Dresses:** Brought in $181,950.71 (15.6% share) with 3,118 units sold and an average rating of 3.79.
+* **Tops:** Led in unit volume with 4,807 units sold, generating $136,875.87 (11.7% share) and the highest category rating of 4.21.
+
+Top individual product performers included the *Black Minimalist Coat* ($37,076.10 revenue; 249 units), *Beige Minimalist Coat* ($34,416.64 revenue; 256 units), *Olive Streetwear Coat* ($34,307.70 revenue; 238 units), *White Romantic Trousers* ($33,388.06 revenue; 691 units), and *Beige Casual Jeans* ($32,993.55 revenue; 467 units).
+
+### 3. Important fashion trends
+* **Style and Color Preferences:** Casual ($287,958.08 revenue, 24.7% share), Romantic ($226,392.06 revenue, 19.4% share), and Minimalist ($218,414.95 revenue, 18.7% share) dominated stylistic choices. Olive ($212,683.10) and Beige ($201,023.24) emerged as the most lucrative colors.
+* **Climate Adaptability:** Industry insights highlight consumer shifts toward breathable, lightweight materials and multi-season versatility (with 51% of consumers in key markets prioritizing lightweight/breathable clothing and 45% seeking natural materials like cotton, linen, and wool), indicating a growing baseline demand for weather-responsive apparel.
+
+### 4. Customer preferences
+* **Ratings and Sentiment:** Customer reviews (totaling 399 with an average rating of 4.03 and an 83.7% recommendation rate) demonstrated a 75.9% positive sentiment rate. 
+* **Product Class Satisfaction:** Customers rated Outerwear highest by product class (mean rating of 4.24 across 58 reviews), followed closely by Knits (4.20) and Pants (4.19). Conversely, Jeans received the lowest product class rating (3.74 across 54 reviews), indicating a gap between high sales volume and actual customer satisfaction.
+
+### 5. Seasonal performance
+Sales performance showed distinct seasonal alignment across categories:
+* **Outerwear and Knitwear** leaned heavily into colder months, generating 72.6% of Outerwear revenue and 66.4% of Knitwear revenue during Autumn/Winter.
+* **Dresses and Skirts** performed strongest in warmer months, capturing 62.8% of Dress revenue and 58.7% of Skirt revenue during Spring/Summer.
+* **Accessories** maintained a balanced seasonal split at 49.3% (Autumn/Winter) versus 50.7% (Spring/Summer).
+
+### 6. Business opportunities
+* **High-Growth Categories:** Accessories (+21.3% YoY growth) and Outerwear (+10.2% YoY growth) represent primary expansion opportunities.
+* **Surging Aesthetics & Palettes:** Minimalist styles grew by 28.2% year-over-year ($95,717.78 in 2024 to $122,697.17 in 2025), and Burgundy color sales expanded by 37.4% ($55,361.67 to $76,062.70), signaling shifting consumer appetite toward targeted trend configurations.
+* **Inventory Optimization:** Addressing the underperformance of lower-tier products (such as Pastel Pink Romantic Skirts, which generated only $7,425.90) offers a chance to reallocate capital into high-converting minimalist outerwear and accessories.
+
+### 7. Strategic recommendations
+* **Assortment Realignment:** Shift capital away from contracting categories—specifically Trousers (-9.3% YoY growth) and Jeans (-0.6% YoY growth)—and reinvest into high
+
+
+## Q2 (run 1) - What do customers prefer and complain about, and how does performance differ between Spring/Summer and Autumn/Winter?
+
+### 1. Executive summary
+Based on the provided sales, customer review, and industry documentation, the dataset encompasses 1,440 records generating 23,500 total units sold and $1,165,405.26 in total revenue, alongside an overall average product rating of 4.05. Customer reviews reflect positive sentiment overall, with an average rating of 4.03 across 399 reviews and an 83.7% recommend rate. Customer preferences lean heavily toward specific categories like Jeans and Outerwear, as well as versatile color palettes such as Olive and Beige. Complaints and lower ratings are concentrated in select lower-performing items, particularly Skirts and Dresses, which face customer friction. Performance divides sharply between seasons, with Knitwear and Outerwear dominating Autumn/Winter, and Dresses, Skirts, and Tops leading in Spring/Summer. 
+
+### 2. Top-performing clothing categories
+Top-performing categories are determined by total units sold, revenue generation, and category share:
+* **Jeans:** Led all categories in sales volume and revenue share, accounting for 3,654 units sold ($227,504.49 revenue, 19.5% share) and a 3.90 average rating.
+* **Outerwear:** Generated the second-highest revenue with $210,610.98 across 1,646 units sold (18.1% share), backed by a strong 4.08 average rating.
+* **Dresses:** Achieved 3,118 units sold and $181,950.71 in revenue (15.6% share) with a 3.79 average rating.
+* **Tops:** Recorded the highest unit sales volume at 4,807 units, generating $136,875.87 (11.7% share) with a 4.21 average rating.
+* **Accessories & Trousers:** Accessories led in item count growth, surging 21.3% YoY from $46,033.49 in 2024 to $55,829.74 in 2025. Trousers generated 2,373 units and $117,116.76 (10.0% share).
+
+### 3. Important fashion trends
+* **Style Performance:** Casual wear is the dominant style preference, pulling in 5,597 units and $287,958.08 (24.7% revenue share). Romantic styles followed closely with 4,127 units and $226,392.06 (19.4% share).
+* **YoY Growth by Style:** Minimalist styles experienced the most rapid growth, jumping 28.2% YoY from $95,717.78 in 2024 to $122,697.17 in 2025. Streetwear also grew robustly by 11.3% YoY ($82,127.90 to $91,446.22).
+* **Color Trends:** Olive and Beige drove the highest aggregate demand, accounting for 18.2% ($212,683.10) and 17.2% ($201,023.24) of total revenue, respectively. Meanwhile, Burgundy experienced the fastest color-specific growth, soaring 37.4% YoY from $55,361.67 in 2024 to $76,062.70 in 2025.
+
+### 4. Customer preferences
+* **Top Products:** Customers heavily favor core functional and versatile pieces. The top-selling product by revenue was the *Black Minimalist Coat* ($37,076.10 revenue, 249 units), while the *White Romantic Trousers* achieved the highest single-product unit volume at 691 units ($33,388.06 revenue). 
+* **Customer Satisfaction by Class:** Review metrics show that *Outerwear* (mean rating 4.24 across 58 reviews), *Knits* (4.20 across 51 reviews), and *Pants* (4.19 across 43 reviews) enjoy the highest customer satisfaction. 
+* **Sentiment Breakdown:** Of the 399 customer reviews, 75.9% are positive, 19.8% are neutral, and only 4.3% are negative (with a rating distribution showing 303 ratings at 4 or 5 stars out of 399).
+
+### 5. Seasonal performance
+Sales behavior splits significantly across seasons, aligning with functional demands:
+* **Autumn/Winter Dominance:** 
+  * *Outerwear* heavily skews toward the colder months, deriving 72.6% of its revenue from Autumn/Winter and only 27.4% from Spring/Summer.
+  * *Knitwear* follows a similar pattern, securing 66.4% of its revenue during Autumn/Winter compared to 33.6% in Spring/Summer.
+  * *Trousers* (52.6%) and *Jeans* (50.5%) also lean slightly toward Autumn/Winter.
+* **Spring/Summer Dominance:** 
+  * *
+
+
+## Q3 (run 1) - Based on the data and the industry document, what should the retailer prioritise for its next Autumn/Winter collection?
+
+1. Executive summary
+Based on the integrated analysis of internal sales data, customer feedback, and industry insights, the retailer should prioritize an Autumn/Winter collection centered on high-performing core categories (specifically Outerwear and Knitwear), versatile minimalist and streetwear styles, and high-demand seasonal colors like Olive, Beige, and Burgundy. With total historical sales generating 1,165,405.26 in revenue across 23,500 units, the data indicates that Autumn/Winter heavily drives seasonal demand for specific categories. Furthermore, aligning with industry trends regarding cost management, efficient stock management, and targeted consumer preferences will help insulate margins against rising input costs.
+
+2. Top-performing clothing categories
+The retailer's top revenue-generating categories are Jeans (227,504.49 revenue, 19.5% share) and Outerwear (210,610.98 revenue, 18.1% share), followed by Dresses (181,950.71 revenue, 15.6% share). However, for the Autumn/Winter season specifically, category demand shifts strongly toward weather-appropriate apparel:
+- Outerwear: Generates 72.6% of its annual revenue during Autumn/Winter, backed by strong customer ratings (mean rating of 4.24/5 in reviews).
+- Knitwear: Generates 66.4% of its annual revenue during Autumn/Winter, with a strong average review rating of 4.20/5.
+- Accessories: Demonstrated the highest year-over-year growth at 21.3% (growing from 46,033.49 in 2024 to 55,829.74 in 2025).
+
+3. Important fashion trends
+- Style Growth: Minimalist styles showed exceptional momentum, surging 28.2% year-over-year (from 95,717.78 in 2024 to 122,697.17 in 2025). Streetwear also expanded solidly by 11.3%. 
+- Color Trends: Burgundy is the fastest-growing color, skyrocketing 37.4% year-over-year (from 55,361.67 to 76,062.70). Classic neutral anchors like Olive (3,783 units sold, 212,683.10 revenue) and Beige (3,874 units sold, 201,023.24 revenue) continue to dominate total volume and revenue share.
+- Industry Context: The global fashion document notes that mid-market brands must focus on sourcing closer to market, holding leaner stock, and protecting operating margins as cotton and oil-linked synthetic prices rise.
+
+4. Customer preferences
+- Product Classes: Customers rate Outerwear (4.24/5), Knits (4.20/5), and Pants (4.19/5) the highest. Conversely, Jeans (3.74/5) and Dresses (3.80/5) receive lower average satisfaction scores despite high sales volumes.
+- Overall Sentiment: The brand maintains a positive overall customer sentiment (75.9% positive reviews, 83.7% recommendation rate) across 399 reviews, with an average rating of 4.03.
+- Top Products: Top-performing items like the "Black Minimalist Coat" (37,076.10 revenue) and "Beige Minimalist Coat" (34,416.64 revenue) indicate strong consumer desire for functional, weather-appropriate luxury-leaning basics.
+
+5. Seasonal performance
+- Seasonal Split: Categories have distinct seasonal dependencies. Outerwear (72.6% A/W share) and Knitwear (66.4% A/W share) are heavily weighted toward the Autumn/Winter half of the year. Trousers (52.6%) and Jeans (50.5%) also lean slightly toward Autumn/Winter.
+- Historical Revenue: The data indicates robust baseline performance across the dataset's 1,440 records, though year-over-year trends show shifting consumer demand away from pastels and soft romantic styles toward structured, minimalist pieces.
+
+6. Business opportunities
+- High-Growth Segments: Capitalize on the 28.2% surge in Minimalist apparel and the 37.4% surge in Burgundy items by introducing curated capsule lines combining both.
+- Margin Protection: Align with the mid-market strategy highlighted in the industry document—focusing on leaner inventory and high-efficiency operations to mitigate rising raw material costs (such as cotton and synthetic fibers).
+- Cross-Selling Accessories: With Accessories growing at 21.3% YoY and maintaining a solid 4.13/5 customer rating, bundling winter accessories (scarves, beanies) with Outerwear offers strong basket-size expansion opportunities.
+
+7. Strategic recommendations
+- Prioritize Outerwear and Knitwear: Allocate a major share of the upcoming Autumn/Winter inventory budget to Outerwear and Knitwear, given their >66% seasonal revenue concentration and high customer satisfaction ratings (4.24 and 4.20 out of 5).
+- Focus on Minimalist and Streetwear Silhouettes: Emphasize Minimalist designs (led by top items like the Black and Beige Minimalist Coats) and Streetwear elements, leveraging their strong YoY growth rates of 28.2% and 11.3% respectively
+
+
+## Q4 (run 1) - What was our market share compared with Zara in Turkey in 2025, and which colours will be the best sellers in 2028?
+
+1. Executive summary
+Based on the provided sales data and industry documentation, the brand generated a total revenue of $1,165,405.26 across 23,500 units and 60 products from 2024 to 2025. While the dataset provides comprehensive internal sales performance across categories, colours, and styles, it does not contain specific market share data for our brand or Zara in Turkey for the year 2025, nor does it project color best-sellers out to the year 2028. However, historical color trends show that Olive ($212,683.10 revenue, 18.2% share) and Beige ($201,023.24 revenue, 17.2% share) led performance in 2024–2025, while Burgundy experienced the fastest year-over-year growth at 37.4%.
+
+2. Top-performing clothing categories
+By revenue share, the top-performing categories from 2024 to 2025 were:
+• Jeans: 19.5% share ($227,504.49 revenue, 3,654 units sold)
+• Outerwear: 18.1% share ($210,610.98 revenue, 1,646 units sold)
+• Dresses: 15.6% share ($181,950.71 revenue, 3,118 units sold)
+• Tops: 11.7% share ($136,875.87 revenue, 4,807 units sold)
+• Trousers & Knitwear: 10.0% share each ($117,116.76 and $117,079.22 respectively)
+
+3. Important fashion trends
+• Style Performance: Casual styles dominated with 24.7% revenue share ($287,958.08), followed by Romantic (19.4%) and Minimalist (18.7%). 
+• Style Growth: Minimalist apparel saw the strongest year-over-year growth at 28.2% (rising from $95,717.78 in 2024 to $122,697.17 in 2025), alongside Streetwear growth of 11.3%.
+• Color Trends: Burgundy demonstrated explosive year-over-year growth of 37.4% ($55,361.67 to $76,062.70), and Black grew by 11.9%.
+
+4. Customer preferences
+• Overall Sentiment: Customers showed a high level of satisfaction, with an average rating of 4.05 across products, an overall review rating of 4.03, an 83.7% recommendation rate, and 75.9% positive sentiment.
+• Product Classes: Outerwear received the highest average product class rating (4.24 mean across 58 reviews), followed closely by Knits (4.20) and Pants (4.19). Conversely, Jeans (3.74) and Dresses (3.80) received lower average ratings.
+• Versatility: Industry insights indicate that 50% of consumers in major markets prefer versatile clothing that functions across multiple seasons.
+
+5. Seasonal performance
+Seasonal analysis reveals clear purchasing habits across categories:
+• Outerwear is heavily weighted toward Autumn/Winter, accounting for 72.6% of its revenue (compared to 27.4% in Spring/Summer).
+• Knitwear likewise leans strongly toward Autumn/Winter at 66.4%.
+• Conversely, Dresses (62.8%), Skirts (58.7%), and Tops (54.9%) perform best in the Spring/Summer seasons.
+• Accessories maintain an almost even split between Autumn/Winter (49.3%) and Spring/Summer (50.7%).
+
+6. Business opportunities
+• High-Growth Segments: Minimalist styles (+28.2% YoY) and Burgundy colored items (+37.4% YoY) represent prime expansion opportunities due to rapidly accelerating consumer demand.
+• Category Expansion: Accessories showed strong momentum with a 21.3% year-over-year growth ($46,033.49 to $55,829.74), making it a lucrative area for scaling.
+• Geographic and Supply Insights: Industry data notes that Zara utilizes Turkey as part of its quick-response regional supply network (alongside Spain, Portugal, and Morocco), highlighting Turkey's strategic operational value for fast-fashion manufacturing and lead-time optimization.
+
+7. Strategic recommendations
+• Capitalize on Growth Trends: Allocate inventory and marketing budgets toward high-growth vectors such as Minimalist apparel and Burgundy-toned collections to capture rising consumer interest.
+• Address Underperforming Items: Review customer feedback and quality metrics for Jeans and Dresses—which lagged in customer ratings (3.74 and 3.80 respectively)—to reduce return rates and improve satisfaction.
+• Optimize Seasonal Stocking: Align inventory procurement strictly with seasonal demands (e.g., heavy Outerwear and Knitwear push for Autumn/Winter; Dresses and Skirts push for Spring/Summer) to protect profit margins and prevent unsold inventory.
+
+8. Limitations
+• Missing Competitor and Geographic Data: The provided dataset contains internal sales figures only and lacks comparative market share metrics for Zara or

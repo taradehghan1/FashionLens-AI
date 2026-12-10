@@ -1,0 +1,6 @@
+technique,accuracy,relevance,completeness,clarity,business_usefulness,hallucination_control,document_grounding,total,numeric_support_rate,response_time_s,word_count,total_tokens,hallucination_flag
+Zero-Shot,4.5,4.75,4.5,5.0,4.0,3.5,3.5,29.75,93.38,3.36,478.75,5326.5,0
+Role-Based,3.25,4.75,4.0,4.5,2.75,2.5,3.75,25.5,88.5,3.59,555.75,5458.75,0
+Structured,3.75,3.75,3.25,3.5,2.75,3.75,3.5,24.25,99.68,3.54,569.25,5607.75,0
+Few-Shot,4.25,4.0,3.25,5.0,4.25,4.0,3.75,28.5,100.0,1.98,240.0,4880.5,1
+Context-Grounded,4.5,5.0,4.25,4.0,3.25,4.25,4.75,30.0,93.68,2.68,407.5,5447.75,0

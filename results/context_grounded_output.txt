@@ -1,0 +1,134 @@
+# Context-Grounded - model gemini-3.5-flash-lite
+
+
+## Q1 (run 1) - Which clothing categories and products performed best, and how did category performance change between the two most recent years?
+
+### 1. Verified findings
+* **Top-performing categories by revenue and units sold:**
+  * **Jeans:** Generated the highest revenue at $227,504.49 (19.5% share) with 3,654 units sold and an average rating of 3.90 [Dataset].
+  * **Outerwear:** Generated the second-highest revenue at $210,610.98 (18.1% share) with 1,646 units sold and an average rating of 4.08 [Dataset].
+  * **Tops:** Recorded the highest volume with 4,807 units sold, generating $136,875.87 (11.7% share) with an average rating of 4.21 [Dataset].
+  * **Dresses:** Generated $181,950.71 (15.6% share) with 3,118 units sold and an average rating of 3.79 [Dataset].
+* **Top-performing individual products:**
+  * *Black Minimalist Coat:* 249 units sold, $37,076.10 revenue, 3.85 average rating, 3.2% share [Dataset].
+  * *Beige Minimalist Coat:* 256 units sold, $34,416.64 revenue, 4.39 average rating, 3.0% share [Dataset].
+  * *Olive Streetwear Coat:* 238 units sold, $34,307.70 revenue, 3.95 average rating, 2.9% share [Dataset].
+  * *White Romantic Trousers:* 691 units sold, $33,388.06 revenue, 4.06 average rating, 2.9% share [Dataset].
+  * *Beige Casual Jeans:* 467 units sold, $32,993.55 revenue, 4.39 average rating, 2.8% share [Dataset].
+* **Year-over-year (YoY) category growth (2024 to 2025):**
+  * **Accessories:** Grew from $46,033.49 to $55,829.74 (+21.3%) [Dataset].
+  * **Outerwear:** Grew from $100,179.80 to $110,431.18 (+10.2%) [Dataset].
+  * **Knitwear:** Grew from $56,440.47 to $60,638.75 (+7.4%) [Dataset].
+  * **Skirts:** Grew from $35,308.76 to $37,095.24 (+5.1%) [Dataset].
+  * **Dresses:** Grew from $88,805.81 to $93,144.90 (+4.9%) [Dataset].
+  * **Tops:** Grew from $66,952.22 to $69,923.65 (+4.4%) [Dataset].
+  * **Jeans:** Declined from $114,073.09 to $113,431.40 (-0.6%) [Dataset].
+  * **Trousers:** Declined from $61,420.54 to $55,696.22 (-9.3%) [Dataset].
+
+### 2. Supporting evidence
+* Revenue calculations for YoY growth percentage: 
+  * Accessories calculation: $(55829.74 - 46033.49) / 46033.49 \times 100 = 21.3\%$ [Dataset].
+  * Outerwear calculation: $(110431.18 - 100179.80) / 100179.80 \times 100 = 10.2\%$ [Dataset].
+  * Trousers calculation: $(55696.22 - 61420.54) / 61420.54 \times 100 = -9.3\%$ [Dataset].
+* Rating data shows Outerwear holds a high customer review class mean of 4.24 across 58 reviews, while Jeans holds a 3.74 mean across 54 reviews [Dataset].
+
+### 3. Possible interpretations
+* Categories with high initial investment like Jeans and Outerwear drive the largest total revenue shares (19.5% and 18.1%), indicating high price points or strong consumer demand for core staple items [Dataset].
+* Rapid growth in Accessories (+21.3%) and Outerwear (+10.2%) suggests consumers are increasingly spending on supplemental and climate-adjacent categories [Dataset]. This aligns with industry observations regarding brands diversifying their assortments to navigate shifting weather and shopping habits [Document].
+
+### 4. Business recommendations
+* Prioritize inventory and promotional support for high-revenue drivers like Jeans and Outerwear, while capitalizing on the surging momentum seen in Accessories and Outerwear year-over-year [Dataset].
+* Align product and assortment decisions with
+
+
+## Q2 (run 1) - What do customers prefer and complain about, and how does performance differ between Spring/Summer and Autumn/Winter?
+
+### 1. Verified findings
+* **Category and Seasonality Preferences [Dataset]:** 
+  * Outerwear generates 72.6% of its revenue in Autumn/Winter and 27.4% in Spring/Summer.
+  * Knitwear generates 66.4% of its revenue in Autumn/Winter and 33.6% in Spring/Summer.
+  * Dresses generate 62.8% of their revenue in Spring/Summer and 37.2% in Autumn/Winter.
+  * Skirts generate 58.7% of their revenue in Spring/Summer and 41.3% in Autumn/Winter.
+  * Accessories are evenly split: 50.7% in Spring/Summer and 49.3% in Autumn/Winter.
+  * Jeans are evenly split: 50.5% in Autumn/Winter and 49.5% in Spring/Summer.
+* **Customer Review and Rating Preferences [Dataset]:**
+  * Overall customer satisfaction averages 4.03 out of 5 across 399 reviews, with an 83.7% recommend rate.
+  * Rating distribution shows 1-star (1), 2-star (16), 3-star (79), 4-star (177), and 5-star (126) ratings.
+  * Sentiment breakdown from ratings: 75.9% Positive, 19.8% Neutral, and 4.3% Negative.
+  * Average rating by product class: Outerwear (4.24), Knits (4.20), Pants (4.19), Accessories (4.13), Sweaters (4.06), Skirts (3.84), Dresses (3.80), and Jeans (3.74).
+* **Industry Context on Weather and Seasonal Predictability [Document]:**
+  * 41% of executives stated that seasonal sales fell short of expectations in 2026, with over a fifth blaming unexpected weather for heavier markdowns and unsold stock.
+
+### 2. Supporting evidence
+* **Seasonal Splits Calculation [Dataset]:** 
+  * Outerwear: $72.6\% \text{ (Autumn/Winter)} + 27.4\% \text{ (Spring/Summer)} = 100\%$
+  * Knitwear: $66.4\% \text{ (Autumn/Winter)} + 33.6\% \text{ (Spring/Summer)} = 100\%$
+  * Dresses: $37.2\% \text{ (Autumn/Winter)} + 62.8\% \text{ (Spring/Summer)} = 100\%$
+  * Skirts: $41.3\% \text{ (Autumn/Winter)} + 58.7\% \text{ (Spring/Summer)} = 100\%$
+* **Review Sentiment Breakdown [Dataset]:** 
+  * Negative sentiment accounts for 4.3% of reviews (comprising 1-star [1 review] and 2-star [16 reviews], totaling 17 reviews out of 399: $\frac{17}{399} \approx 4.26\%$, rounded to 4.3%).
+* **Weather Disruption Impact [Document]:** 
+  * 41% executive shortfall statistic and the expectation of a record-breaking El Niño forecast for 2027.
+
+### 3. Possible interpretations
+* **Weather Volatility vs. Consumer Demand:** The heavy concentration of Outerwear (72.6%) and Knitwear (66.4%) in Autumn/Winter, alongside Dresses (62.8%) and Skirts (58.7%) in Spring/Summer, maps to traditional seasonal expectations [Dataset]. However, given that 41% of executives reported missed seasonal expectations due to unexpected weather [Document], traditional rigid seasonal planning may cause inventory mismatches.
+* **Product-Specific Satisfaction Gaps:** Lower average ratings for Jeans (3.74), Dresses (3.80), and Skirts (3.84) compared to Outerwear (4.24) and Knits (4.20) suggest that customers experience more quality, fit, or performance issues with lower-rated classes [Dataset].
+
+### 4. Business recommendations
+* **Flexible Inventory Scheduling:** Align with industry insights to order smaller initial batches and leverage agile restocking to mitigate unpredictable weather patterns, avoiding heavier markdowns [Document].
+* **Season-Targeted Marketing:** Direct promotional budgets toward Dresses and Skirts during Spring/Summer (where they secure 62.8% and 58.7% of their respective revenues) and focus Outerwear and Knitwear campaigns heavily on Autumn/Winter [Dataset].
+* **Quality Improvement Initiatives:** Review product designs and specifications in lower-rated classes (Jeans, Dresses, Skirts) to address underlying customer dissatisfaction [Dataset].
+
+### 5. Data limitations
+The available data is insufficient to fully answer qualitative customer complaints. While the dataset provides numeric ratings (1 to 5 stars) and sentiment percentages derived from them [Dataset], it lacks verbatim text feedback, return reasons, or specific qualitative complaint categories (such as sizing issues, fabric durability, or shipping delays). To analyze exact complaints, qualitative customer survey logs or text review transcripts would be required.
+
+
+## Q3 (run 1) - Based on the data and the industry document, what should the retailer prioritise for its next Autumn/Winter collection?
+
+### 1. Verified findings
+* **Top-performing categories for Autumn/Winter:** Outerwear and Knitwear generate the majority of their revenue during the Autumn/Winter season, with Outerwear achieving 72.6% ($152,903.57 out of $210,610.98 total revenue) and Knitwear achieving 66.4% ($77,740.61 out of $117,079.22 total revenue) of their sales in that season [Dataset].
+* **Category growth and performance:** Accessories achieved the highest year-over-year growth at 21.3% (increasing from $46,033.49 in 2024 to $55,829.74 in 2025), while Outerwear grew by 10.2% (from $100,179.80 in 2024 to $110,431.18 in 2025) [Dataset]. Trousers (-9.3%) and Jeans (-0.6%) declined in year-over-year growth [Dataset].
+* **Color performance and growth:** Burgundy showed the highest year-over-year growth at 37.4% (increasing from $55,361.67 in 2024 to $76,062.70 in 2025), followed by Black at 11.9% and Beige at 9.6% [Dataset]. Olive remains the highest revenue-generating color at $212,683.10 (18.2% share) [Dataset].
+* **Style performance and growth:** Minimalist style led year-over-year growth at 28.2% (rising from $95,717.78 in 2024 to $122,697.17 in 2025), followed by Streetwear at 11.3% [Dataset]. Casual is the largest style by total revenue at $287,958.08 (24.7% share), though its growth declined by 1.9% [Dataset].
+* **Top product highlights:** The "Black Minimalist Coat" generated $37,076.10 in revenue (3.2% share, 3.85 avg rating) and the "Beige Minimalist Coat" generated $34,416.64 in revenue (3.0% share, 4.39 avg rating) [Dataset]. Outerwear also holds the highest average product class rating at 4.24 across 58 reviews [Dataset].
+* **Industry sentiment & economic backdrop:** 42% of fashion executives expect conditions to worsen in 2027, and geopolitical instability is cited as the biggest risk by 79% of executives [Document]. Meanwhile, mid-market players increased sales and profit by holding less stock, sourcing closer to market, and reducing operational costs [Document].
+
+### 2. Supporting evidence
+* **Seasonality calculations (Dataset):**
+  * Outerwear Autumn/Winter revenue share = 72.6% $\rightarrow$ Calculation: $210,610.98 \times 0.726 = \$152,903.57$
+  * Knitwear Autumn/Winter revenue share = 66.4% $\rightarrow$ Calculation: $117,079.22 \times 0.664 = \$77,740.61$
+* **Growth calculations (Dataset):**
+  * Accessories growth: $\frac{55829.74 - 46033.49}{46033.49} \times 100 = 21.3\%$
+  * Burgundy growth: $\frac{76062.70 - 55361.67}{55361.67} \times 100 = 37.4\%$
+  * Minimalist growth: $\frac{122697.17 - 95717.78}{95717.78} \times 100 = 28.2\%$
+* **Executive outlook (Document):** 42% expect worse conditions in 2027; 79% cite geopolitical instability as the top risk. Mid-market success is driven by holding less stock and sourcing closer to market [Document].
+
+### 3. Possible interpretations
+* **Seasonal alignment:** Because Outerwear (72.6%) and Knitwear (66.4%) are heavily weighted toward Autumn/Winter, demand for these categories will naturally peak during colder months [Dataset].
+* **Rising trends:** The exceptional 37.4% growth in Burgundy and 28.2% growth in Minimalist styles—combined with top-selling products like the "Black Minimalist Coat" and "Beige Minimalist Coat"—signal that consumers are gravitating toward clean, minimalist silhouettes in seasonal deep/neutral tones [Dataset].
+* **Macroeconomic adaptation:** Given that fashion executives anticipate a challenging 2027 and mid-market success stems from lean stock practices, lower stock levels combined with high-demand categories can protect margins against rising input costs (such as cotton and oil-linked synthetics) [Dataset, Document].
+
+### 
+
+
+## Q4 (run 1) - What was our market share compared with Zara in Turkey in 2025, and which colours will be the best sellers in 2028?
+
+### 1. Verified findings
+- The available data is insufficient to answer this.
+
+### 2. Supporting evidence
+- [Dataset] / [Document]
+
+### 3. Possible interpretations
+- [Dataset] / [Document]
+
+### 4. Business recommendations
+- [Dataset] / [Document]
+
+### 5. Data limitations
+The provided dataset covers internal synthetic sales data for 60 products totaling 1,165,405.26 in revenue across 2024–2025 and mentions Turkey only as part of Zara's supply chain background in the industry document. It contains no market share figures for Turkey, no comparative data for Zara's sales in Turkey, and no sales or trend forecasts for the year 2028. 
+
+To answer this question, additional data would be needed, including:
+- External market research data on apparel market share in Turkey for 2025.
+- Competitor sales and performance metrics for Zara in the Turkish market.
+- Long-term macroeconomic and consumer trend forecasting data extending to 2028 regarding color preferences.

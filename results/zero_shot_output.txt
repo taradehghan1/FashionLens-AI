@@ -1,0 +1,188 @@
+# Zero-Shot - model gemini-3.5-flash-lite
+
+
+## Q1 (run 1) - Which clothing categories and products performed best, and how did category performance change between the two most recent years?
+
+Based on the provided sales data and industry analytics, here is an analysis of top-performing categories and products, along with how category performance shifted between the two most recent years (2024 and 2025).
+
+---
+
+### **1. Clothing Categories & Products Performance (Overall)**
+
+*   **Top Revenue-Generating Categories:** 
+    1. **Jeans:** $227,504.49 (19.5% share)
+    2. **Outerwear:** $210,610.98 (18.1% share)
+    3. **Dresses:** $181,950.71 (15.6% share)
+*   **Top Unit-Moving Categories:** 
+    *   **Tops** led in sheer volume with **4,807 units sold** (earning $136,875.87), followed by **Accessories** (3,739 units) and **Jeans** (3,654 units).
+*   **Highest Customer-Rated Categories:** 
+    *   **Tops** achieved the highest average rating (4.21), followed closely by **Accessories** (4.15) and **Trousers** (4.10).
+*   **Top Performing Products:**
+    1. *Black Minimalist Coat* ($37,076.10 revenue, 249 units)
+    2. *Beige Minimalist Coat* ($34,416.64 revenue, 256 units)
+    3. *Olive Streetwear Coat* ($34,307.70 revenue, 238 units)
+    4. *White Romantic Trousers* ($33,388.06 revenue, 691 units)
+    5. *Beige Casual Jeans* ($32,993.55 revenue, 467 units)
+
+---
+
+### **2. Year-over-Year (YoY) Performance Changes (2024 vs. 2025)**
+
+Comparing total revenue by category between 2024 and 2025 reveals a clear shift in consumer demand toward accessories and layering staples, while traditional bottoms saw a pullback:
+
+*   **Strongest Growth Categories:**
+    *   **Accessories:** Grew by **+21.3%** (from $46,033.49 in 2024 to $55,829.74 in 2025), representing the fastest-growing sector.
+    *   **Outerwear:** Grew by **+10.2%** (from $100,179.80 to $110,431.18).
+    *   **Knitwear:** Grew by **+7.4%** (from $56,440.47 to $60,638.75).
+    *   Moderate growth was also seen in Skirts (+5.1%), Dresses (+4.9%), and Tops (+4.4%).
+*   **Declining Categories:**
+    *   **Jeans:** Experienced a slight contraction of **-0.6%** (from $114,073.09 down to $113,431.40).
+    *   **Trousers:** Suffered the steepest decline at **-9.3%** (dropping from $61,420.54 to $55,696.22).
+
+---
+
+### **3. Key Findings**
+
+1. **High-Value vs. High-Volume Disconnect:** While categories like Jeans and Outerwear command the highest overall revenue shares (nearly 20% each), categories like Tops and Accessories drive high units and high customer satisfaction (ratings above 4.15).
+2. **Shift Toward Accessories and Versatility:** Accessories (+21.3%) and Outerwear (+10.2%) saw substantial YoY growth, aligning with broader industry trends highlighting that consumers are prioritizing versatile layering pieces, weather-adaptable apparel, and "little luxuries" (such as accessories) where they can spend flexibly.
+3. **Softening in Bottoms:** Trousers (-9.3%) and Jeans (-0.6%) experienced drops in annual revenue, signaling a potential consumer pivot away from formal or rigid lower-body items toward comfort-driven or transitional categories.
+
+---
+
+### **4. Business Recommendations**
+
+*   **Prioritize Inventory & Assortment Optimization:** Given that industry executives rank *inventory optimization* and *assortment mix optimization* as the top two strategies to protect margins, retailers should reallocate capital away from declining segments (like Trousers) and reinvest it into high-growth categories like Accessories and Outerwear.
+*   **Expand Year-Round Versatility:** With shopping patterns shifting due to unpredictable weather, brands should lean into cross-seasonal, breathable, and layering-friendly items (mirroring successful Minimalist coats and transitional knitwear/outerwear).
+*   **Leverage AI and Digital Forecasting:** Implement advanced forecasting tools—as highlighted in the industry insights—to align stock levels tightly with localized weather and regional demand, reducing overstock and minimizing markdowns on slower-moving seasonal items (such as skirts and certain trousers).
+
+
+## Q2 (run 1) - What do customers prefer and complain about, and how does performance differ between Spring/Summer and Autumn/Winter?
+
+Based on an analysis of the provided sales and review datasets, here is a detailed breakdown of customer preferences, complaints, and seasonal performance differences.
+
+---
+
+### **1. What Customers Prefer**
+
+*   **Categories:** 
+    *   **Tops** and **Jeans** lead in volume. Tops are the most-sold category (4,807 units), while Jeans generate the highest overall revenue ($227,504.49, representing 19.5% of total sales).
+    *   **Accessories** demonstrate strong momentum, showing the highest year-over-year growth at **+21.3%**.
+*   **Colors:** 
+    *   **Olive** ($212.68K revenue) and **Beige** ($201.02K revenue) are the clear consumer favorites, capturing a combined 35.4% of total revenue. 
+    *   **Burgundy** is the fastest-rising color trend, surging **+37.4%** YoY in 2025.
+*   **Styles:** 
+    *   **Casual** apparel is the most popular style by volume and revenue ($287.96K).
+    *   **Minimalist** style is experiencing the highest growth (**+28.2%** YoY), indicating a strong shift toward clean, functional designs.
+*   **Overall Satisfaction:** Customers express high satisfaction with **Outerwear** (mean rating 4.24) and **Knits** (mean rating 4.20), and general sentiment remains very positive overall (75.9% positive reviews, with an 83.7% recommendation rate).
+
+---
+
+### **2. What Customers Complain About**
+
+*   **Underperforming Categories:** 
+    *   **Jeans** (3.74 rating), **Dresses** (3.80 rating), and **Skirts** (3.84 rating) receive the lowest class-level ratings from customers, signaling potential issues with fit, comfort, or quality.
+*   **Specific Product Pain Points:** 
+    *   Skirt variations perform notably poorly in customer satisfaction. For example, the *White Casual Skirt* ranks at the bottom of the catalog with a low **3.48 average rating**, pointing to specific quality or design flaws in everyday casual skirts.
+*   **Negative Sentiment:** 
+    *   While overall sentiment is high, 4.3% of reviews are negative and nearly 20% are neutral, heavily concentrated in lower-rated categories like denim and dresses.
+
+---
+
+### **3. Performance Differences: Spring/Summer (S/S) vs. Autumn/Winter (A/W)**
+
+Seasonal reliance varies drastically by product category:
+*   **Cold-Weather Dominance:** Unsurprisingly, **Outerwear** (72.6% A/W) and **Knitwear** (66.4% A/W) rely heavily on the Autumn/Winter seasons.
+*   **Warm-Weather Dominance:** **Dresses** (62.8% S/S) and **Skirts** (58.7% S/S) peak during Spring/Summer.
+*   **All-Season Staples:** Categories like **Accessories** (50.7% S/S vs. 49.3% A/W) and **Jeans** (49.5% S/S vs. 50.5% A/W) maintain a near-even split across seasons, serving as reliable year-round inventory.
+
+---
+
+### **4. Business Recommendations**
+
+1.  **Capitalize on High-Growth Trends:** 
+    *   Increase production and marketing allocations for **Minimalist** styles (+28.2% YoY) and **Burgundy** colorways (+37.4% YoY), which are experiencing explosive demand.
+    *   Expand the **Accessories** line, as it shows strong double-digit growth (+21.3%) and healthy customer ratings.
+2.  **Fix Product Quality in Low-Rated Categories:** 
+    *   Conduct a quality and fit audit on **Jeans** and **Skirts** (particularly casual skirts like the *White Casual Skirt*, which sits at a 3.48 rating). Fixing recurring fit or material complaints will protect brand reputation and capture lost revenue.
+3.  **Adopt Agile, Weather-Responsive Inventory Management:** 
+    *   Drawing from industry insights on unpredictable weather patterns, brands should avoid over-committing to rigid seasonal drops. Utilize shorter supply chain loops and localized restocking to respond dynamically to unseasonable weather (aligning with El Niño-related retail fluctuations).
+4.  **Leverage Core Functional Staples:** 
+    *   Mirror successful retail models (such as Uniqlo's core-range strategy mentioned in the industry text) by focusing on refining dependable year-round items (like **Beige Casual Jeans** or basic **Tops**) rather than constantly reinventing collections every season.
+
+
+## Q3 (run 1) - Based on the data and the industry document, what should the retailer prioritise for its next Autumn/Winter collection?
+
+Based on the provided sales data and industry insights, here is an analysis of the main fashion trends and strategic recommendations for the retailer's upcoming **Autumn/Winter (A/W)** collection.
+
+---
+
+### **1. Key Findings & Fashion Trends from the Data**
+
+* **Seasonal Dominance in Outerwear & Knitwear:** 
+  * Outerwear accounts for **72.6%** of its annual revenue during Autumn/Winter, and Knitwear accounts for **66.4%**. These two categories are absolute essentials for the upcoming season.
+* **Top-Performing Categories & Growth Drivers:**
+  * **Accessories** showed strong year-over-year (YoY) growth (**+21.3%**), making it a high-potential add-on category.
+  * **Minimalist** styles are surging with a **+28.2% YoY growth**, and **Streetwear** continues a steady upward trajectory (**+11.3% YoY**). 
+* **Color Trends:**
+  * **Burgundy** is the standout growth color, boasting a massive **+37.4% YoY growth** rate, making it a critical seasonal shade. 
+  * **Beige** (17.2% revenue share) and **Olive** (18.2% revenue share) remain foundational pillars with high volume and solid customer satisfaction.
+* **Product-Level Winners:**
+  * The dataset’s top-performing products are dominated by **Minimalist Coats** and structured outerwear in neutral tones (e.g., *Black Minimalist Coat*, *Beige Minimalist Coat*, *Olive Streetwear Coat*), highlighting strong consumer demand for high-utility, stylish cold-weather layers.
+* **Customer Sentiment:**
+  * Customers rate **Outerwear (4.24 mean rating)** and **Knits/Sweaters (~4.13 mean rating)** highest among product classes, indicating that quality in these categories directly correlates with customer satisfaction and positive reviews.
+
+---
+
+### **2. Business Recommendations for the A/W Collection**
+
+To maximize revenue and profitability for the next Autumn/Winter collection, the retailer should prioritize the following actions:
+
+1. **Heavy Investment in Outerwear & Knitwear:**
+   * Allocate the majority of inventory budget to Outerwear and Knitwear, capitalizing on their proven ~70% seasonal revenue concentration. Focus heavily on high-rated categories (Outerwear and Knits lead customer satisfaction scores).
+2. **Double Down on the Minimalist Trend & Burgundy Colorway:**
+   * Align new A/W designs with the high-growth **Minimalist** style (+28.2% growth).
+   * Incorporate **Burgundy** as a hero color across knitwear, accessories, and outerwear to capture its exceptional momentum (+37.4% growth). Anchor the palette with strong supporting volumes of **Beige** and **Olive**.
+3. **Expand High-Margin Accessories:**
+   * Given the **+21.3% YoY growth** in Accessories, develop an expanded line of A/W-appropriate add-ons (scarves, beanies, leather gloves) in matching trend colors (Burgundy, Olive, Beige) to lift average order values.
+4. **Optimize Product Assortment (Cut Underperformers):**
+   * Review underperforming items—specifically low-performing seasonal skirts (e.g., *Pastel Pink Romantic Skirt*, *Olive Bohemian Skirt*) which showed weak sales—and reallocate capital into high-demand coat and trouser lines.
+
+
+## Q4 (run 1) - What was our market share compared with Zara in Turkey in 2025, and which colours will be the best sellers in 2028?
+
+Based on the provided sales dataset and industry context, here is the analysis answering your specific questions, along with key findings and business recommendations.
+
+---
+
+### **Direct Answers to Your Questions**
+
+1. **Market Share Compared with Zara in Turkey (2025):**
+   * **Data Limitation:** The provided internal sales dataset tracks proprietary brand data (total revenue of $1,165,405.26 across 60 products) but **does not contain competitor data for Zara** or broader Turkish market sizing. Therefore, a direct market share comparison against Zara in Turkey cannot be calculated from this dataset. 
+   * *Industry Context Note:* While the industry document mentions that Zara utilizes Turkey as part of its near-shoring supply chain network (alongside Spain, Portugal, and Morocco), it provides no specific financial market share metrics for Turkey in 2025.
+
+2. **Best-Selling Colours in 2028:**
+   * **Data Limitation:** The sales dataset covers historical performance strictly from **2024 through 2025**. It does not include predictive forecasting models or trend extrapolations for 2028. 
+   * *Historical Baseline:* Based on 2024–2025 performance, the current top-performing revenue colours are **Olive** ($212.6K revenue, 18.2% share) and **Beige** ($201.0K revenue, 17.2% share), while **Burgundy** showed the fastest year-over-year growth (+37.4%). However, these represent past results and cannot be definitively projected as best sellers for 2028 without forward-looking predictive data.
+
+---
+
+### **Key Findings from the Fashion Data**
+
+* **Top Performing Categories & Growth:**
+  * **Jeans** (19.5% share) and **Outerwear** (18.1% share) generate the highest overall revenue.
+  * **Accessories** experienced the strongest year-over-year growth in 2025 (**+21.3%**), followed by **Outerwear** (**+10.2%**). Conversely, Trousers saw a sharp decline (-9.3%).
+* **Dominant Styles & Rising Trends:**
+  * **Casual** leads in total revenue volume (24.7% share), but **Minimalist** styles saw the highest growth in 2025 (**+28.2% YoY**, reaching $122.7K).
+* **Color Performance:**
+  * **Olive** and **Beige** remain the most reliable revenue drivers, while **Burgundy** is the fastest-rising color trend (+37.4% growth in 2025). Meanwhile, Pastel Pink (-14.1%) and White (-5.9%) saw declines.
+* **Customer Sentiment:**
+  * Overall customer satisfaction is high, with an average rating of **4.03/5** and an **83.7% recommendation rate**. Outerwear (4.24 mean rating) and Knits (4.20) are the best-received product classes, whereas Jeans (3.74) and Dresses (3.80) lag behind in customer sentiment.
+
+---
+
+### **Business Recommendations**
+
+1. **Capitalize on High-Growth Segments:** Double down on inventory investment for **Minimalist** styles and **Accessories**, which are demonstrating explosive year-over-year growth. 
+2. **Scale Fast-Growing Color Palettes:** Given Burgundy's massive 37.4% surge in 2025, expand its presence across key apparel lines alongside evergreen staples like Olive and Beige.
+3. **Investigate Low-Performing Categories:** Address quality or fit issues in **Jeans** and **Dresses**, which currently hold lower average customer ratings (3.74 and 3.80, respectively) despite strong sales volume in Jeans.
+4. **Implement Predictive Analytics:** To accurately forecast multi-year trends (such as predicting best sellers for 2028) and benchmark against competitors like Zara, integrate external market intelligence platforms and predictive demand-sensing tools into your analytics stack.

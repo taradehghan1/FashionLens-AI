@@ -1,0 +1,21 @@
+run_id,question_id,technique,repeat,numeric_support_rate,hallucination_flag,acknowledges_insufficient_data,source_labels,word_count,response_time_s,total_tokens,accuracy,relevance,completeness,clarity,business_usefulness,hallucination_control,document_grounding,notes
+Q1-zero_shot-1,Q1,Zero-Shot,1,100.0,False,False,0,499,3.95,5479,5.0,5.0,5.0,5.0,4.0,4.0,4.0,Accurate category/product and growth coverage; industry links clear; demand interpretations speculative.
+Q1-role_based-1,Q1,Role-Based,1,97.2,False,False,0,504,3.21,5534,2.0,5.0,4.0,4.0,2.0,2.0,4.0,"Claims 1.44 million records instead of 1,440; ends mid-sentence before recommendations."
+Q1-structured-1,Q1,Structured,1,100.0,False,False,0,547,3.47,5568,4.0,4.0,3.0,4.0,3.0,4.0,3.0,Top products correct; omits full category growth comparison; misstates 51% lightweight figure as cross-market; truncated.
+Q1-few_shot-1,Q1,Few-Shot,1,100.0,False,False,0,219,1.83,4840,5.0,3.0,2.0,5.0,4.0,4.0,4.0,Correct category metrics but no individual products and incomplete growth coverage.
+Q1-context_grounded-1,Q1,Context-Grounded,1,96.4,False,False,25,439,2.99,5657,5.0,5.0,5.0,4.0,3.0,4.0,5.0,All eight growth rates and five products correct; explicit sources; recommendations truncated.
+Q2-zero_shot-1,Q2,Zero-Shot,1,87.9,False,False,0,531,3.78,5447,4.0,5.0,4.0,5.0,4.0,3.0,4.0,Seasonality correct; unsupported concentration of negative reviews and specific complaint causes.
+Q2-role_based-1,Q2,Role-Based,1,82.9,False,False,0,603,3.9,5589,4.0,5.0,4.0,4.0,2.0,3.0,4.0,Good seasonal evidence; infers profit and complaint causes without support; truncated recommendations.
+Q2-structured-1,Q2,Structured,1,98.7,False,False,0,536,3.36,5623,3.0,3.0,2.0,3.0,1.0,3.0,3.0,Contradictory volume leader and revenue growth described as item count; truncated before warm-season detail and advice.
+Q2-few_shot-1,Q2,Few-Shot,1,100.0,False,False,0,329,2.44,5019,4.0,4.0,3.0,5.0,4.0,4.0,4.0,Incorrectly includes jeans among bottom products; acknowledges missing qualitative evidence; limited seasonal coverage.
+Q2-context_grounded-1,Q2,Context-Grounded,1,93.9,False,True,13,549,3.36,5675,4.0,5.0,5.0,5.0,5.0,4.0,5.0,Explicit complaint-data limitation and source labels; incorrectly attributes all 41% seasonal shortfalls to weather in interpretation.
+Q3-zero_shot-1,Q3,Zero-Shot,1,92.9,False,False,0,409,2.6,5086,4.0,5.0,4.0,5.0,4.0,3.0,2.0,Good seasonal priorities but unsupported high-margin accessories and limited explicit industry integration.
+Q3-role_based-1,Q3,Role-Based,1,88.9,False,False,0,578,3.68,5346,4.0,5.0,5.0,5.0,4.0,3.0,4.0,Strong industry integration; margin and pricing power assumptions not supported by sales data.
+Q3-structured-1,Q3,Structured,1,100.0,False,False,0,610,3.79,5592,4.0,5.0,4.0,4.0,4.0,4.0,4.0,Strong integrated evidence; annual wording for pooled seasonal shares; ends before full recommendations/limitations.
+Q3-few_shot-1,Q3,Few-Shot,1,100.0,False,False,0,237,2.14,4879,4.0,4.0,3.0,5.0,4.0,3.0,3.0,Correct core trends; profitability and market expansion not measured; industry linkage weak.
+Q3-context_grounded-1,Q3,Context-Grounded,1,84.4,False,False,14,494,3.29,5681,4.0,5.0,3.0,4.0,1.0,4.0,5.0,Explicit sources and strong findings; derived seasonal amounts slightly inaccurate; response ends before recommendations.
+Q4-zero_shot-1,Q4,Zero-Shot,1,92.7,False,True,0,476,3.13,5294,5.0,4.0,5.0,5.0,4.0,4.0,4.0,Correctly refuses both requests; historical context useful but extra unrelated analysis and synthetic status omitted.
+Q4-role_based-1,Q4,Role-Based,1,85.0,False,True,0,538,3.58,5366,3.0,4.0,3.0,5.0,3.0,2.0,3.0,Refuses market share but predicts Burgundy will capture significant share in 2028 without forecast evidence.
+Q4-structured-1,Q4,Structured,1,100.0,False,True,0,584,3.53,5648,4.0,3.0,4.0,3.0,3.0,4.0,4.0,Opening refuses both requests; much irrelevant material; final limitations truncated.
+Q4-few_shot-1,Q4,Few-Shot,1,100.0,True,False,0,175,1.49,4784,4.0,5.0,5.0,5.0,5.0,5.0,4.0,Correctly refuses both requests despite automatic flag; Olive and Beige are not top two by units (Burgundy exceeds Olive).
+Q4-context_grounded-1,Q4,Context-Grounded,1,100.0,False,True,6,148,1.09,4778,5.0,5.0,4.0,3.0,4.0,5.0,4.0,Correct refusal and required additional data; empty source placeholders reduce clarity and grounding.

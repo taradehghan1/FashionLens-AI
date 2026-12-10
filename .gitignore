@@ -1,0 +1,27 @@
+# Secrets - never upload
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Large or licensed data you downloaded yourself
+data/Womens Clothing E-Commerce Reviews.csv
+documents/*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+.agents/
+.streamlit/secrets.toml
+
+.agents/
+.venv/
+__pycache__/
+.streamlit/secrets.toml

@@ -1,0 +1,401 @@
+Clothing ID,Age,Title,Review Text,Rating,Recommended IND,Positive Feedback Count,Division Name,Department Name,Class Name,data_origin
+15,53,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,3,General,Bottoms,Pants,SYNTHETIC_DEMO
+3,37,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+17,19,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+45,49,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+24,20,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,1,4,General,Accessories,Accessories,SYNTHETIC_DEMO
+5,49,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+4,59,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,5,General,Tops,Sweaters,SYNTHETIC_DEMO
+37,36,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,0,General,Jackets,Outerwear,SYNTHETIC_DEMO
+3,57,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+16,22,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+35,49,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+2,22,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+19,56,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+39,23,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Bottoms,Pants,SYNTHETIC_DEMO
+38,68,Beautiful design,"Gorgeous white colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+48,18,Beautiful design,"Gorgeous burgundy colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+51,19,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+46,53,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+21,30,It's okay,The coat is fine but nothing special. Sizing runs a bit large.,3,0,0,General,Jackets,Outerwear,SYNTHETIC_DEMO
+7,24,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+44,67,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+34,35,Love it,The top fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,5,General,Tops,Knits,SYNTHETIC_DEMO
+57,32,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Dresses,Dresses,SYNTHETIC_DEMO
+49,47,It's okay,The dress is fine but nothing special. Sizing runs a bit large.,3,1,0,General,Dresses,Dresses,SYNTHETIC_DEMO
+10,18,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+29,57,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+57,27,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,4,General,Dresses,Dresses,SYNTHETIC_DEMO
+39,52,Beautiful design,"Gorgeous white colour, exactly like the photo. Very comfortable to wear all day.",5,1,0,General,Bottoms,Pants,SYNTHETIC_DEMO
+3,26,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+12,36,Beautiful design,"Gorgeous beige colour, exactly like the photo. Very comfortable to wear all day.",5,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+1,67,Great quality,"Well made dress, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+30,34,Very nice,"Nice skirt, true to size. The material is a little thin but overall I am happy.",4,1,3,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+56,42,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Accessories,Accessories,SYNTHETIC_DEMO
+36,66,Great quality,"Well made knit sweater, the stitching is neat and it washed well. Worth the price.",5,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+30,63,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+7,54,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,5,General,Bottoms,Pants,SYNTHETIC_DEMO
+35,43,Love it,The jeans fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+17,37,It's okay,The dress is fine but nothing special. Sizing runs a bit large.,3,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+12,37,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,1,4,General,Tops,Sweaters,SYNTHETIC_DEMO
+10,19,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+54,28,Love it,The skirt fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+30,52,Love it,The skirt fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+17,24,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+19,64,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+53,36,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+31,41,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,4,General,Bottoms,Pants,SYNTHETIC_DEMO
+32,68,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,0,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+33,54,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+15,62,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,0,General,Bottoms,Pants,SYNTHETIC_DEMO
+5,51,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Jackets,Outerwear,SYNTHETIC_DEMO
+32,43,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+55,23,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+33,42,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+18,62,Love it,The top fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+21,53,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,6,General,Jackets,Outerwear,SYNTHETIC_DEMO
+6,47,Love it,The skirt fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+27,34,Disappointed,The jeans runs small and the fit is unflattering. I will return it.,2,0,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+16,63,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,1,4,General,Accessories,Accessories,SYNTHETIC_DEMO
+49,19,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,4,General,Dresses,Dresses,SYNTHETIC_DEMO
+3,41,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+24,22,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+48,40,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+42,40,Disappointed,The top runs small and the fit is unflattering. I will return it.,2,0,5,General,Tops,Knits,SYNTHETIC_DEMO
+55,56,Love it,The trousers fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+38,69,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,0,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+1,55,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+59,49,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,4,General,Bottoms,Jeans,SYNTHETIC_DEMO
+39,67,Beautiful design,"Gorgeous white colour, exactly like the photo. Very comfortable to wear all day.",5,1,6,General,Bottoms,Pants,SYNTHETIC_DEMO
+5,45,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+32,44,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+56,68,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Accessories,Accessories,SYNTHETIC_DEMO
+30,42,Very nice,"Nice skirt, true to size. The material is a little thin but overall I am happy.",4,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+18,55,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+36,46,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+40,68,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,0,General,Accessories,Accessories,SYNTHETIC_DEMO
+60,62,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,0,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+3,45,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+56,27,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,5,General,Accessories,Accessories,SYNTHETIC_DEMO
+11,30,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+19,31,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+3,50,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,4,General,Bottoms,Jeans,SYNTHETIC_DEMO
+25,33,It's okay,The dress is fine but nothing special. Sizing runs a bit large.,3,0,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+16,47,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+53,44,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+31,49,It's okay,The trousers is fine but nothing special. Sizing runs a bit large.,3,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+12,49,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+51,44,Disappointed,The jeans runs small and the fit is unflattering. I will return it.,2,0,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+38,52,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,0,3,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+13,44,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+36,29,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+43,52,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+11,36,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+26,67,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+13,22,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+41,29,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+13,24,Beautiful design,"Gorgeous white colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+51,19,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+21,20,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+60,22,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+12,49,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Tops,Sweaters,SYNTHETIC_DEMO
+48,69,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+26,40,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+60,22,Good buy,Comfortable and stylish. The denim blue shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+10,63,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,8,General,Tops,Knits,SYNTHETIC_DEMO
+34,25,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,4,General,Tops,Knits,SYNTHETIC_DEMO
+26,65,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+44,42,Great quality,"Well made knit sweater, the stitching is neat and it washed well. Worth the price.",5,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+44,62,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+7,62,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+53,44,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+29,18,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+56,30,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,0,General,Accessories,Accessories,SYNTHETIC_DEMO
+26,29,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,7,General,Tops,Knits,SYNTHETIC_DEMO
+21,22,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+30,39,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+14,54,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+1,23,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,4,General,Dresses,Dresses,SYNTHETIC_DEMO
+34,28,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+17,41,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,4,General,Dresses,Dresses,SYNTHETIC_DEMO
+40,21,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+5,59,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+51,46,Beautiful design,"Gorgeous pastel pink colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+49,49,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+29,40,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+46,36,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,4,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+41,54,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+32,66,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+23,40,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+1,64,Beautiful design,"Gorgeous pastel pink colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+41,31,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+51,60,Love it,The jeans fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+8,19,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,4,General,Accessories,Accessories,SYNTHETIC_DEMO
+18,48,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,3,General,Tops,Knits,SYNTHETIC_DEMO
+60,44,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+3,46,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,1,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+12,60,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,0,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+49,46,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+24,40,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+17,34,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+34,45,Good buy,Comfortable and stylish. The denim blue shade is slightly darker than pictured.,4,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+37,41,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+21,27,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+13,56,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+6,67,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+3,24,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+57,54,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+21,27,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+26,28,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+38,51,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,0,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+9,48,It's okay,The dress is fine but nothing special. Sizing runs a bit large.,3,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+27,21,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,0,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+60,30,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,0,General,Tops,Sweaters,SYNTHETIC_DEMO
+41,55,Love it,The dress fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+21,62,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+4,39,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+10,20,Beautiful design,"Gorgeous black colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+49,34,Beautiful design,"Gorgeous burgundy colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+44,64,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,6,General,Tops,Sweaters,SYNTHETIC_DEMO
+11,28,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+33,34,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+31,52,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+56,31,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,4,General,Accessories,Accessories,SYNTHETIC_DEMO
+30,34,Beautiful design,"Gorgeous burgundy colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+51,68,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,0,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+13,52,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+17,51,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+6,40,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,0,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+39,32,It's okay,The trousers is fine but nothing special. Sizing runs a bit large.,3,0,3,General,Bottoms,Pants,SYNTHETIC_DEMO
+2,52,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+11,61,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+13,25,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+38,33,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,0,0,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+58,48,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,3,General,Tops,Knits,SYNTHETIC_DEMO
+55,57,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Bottoms,Pants,SYNTHETIC_DEMO
+32,46,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+48,42,Great quality,"Well made scarf, the stitching is neat and it washed well. Worth the price.",5,1,5,General,Accessories,Accessories,SYNTHETIC_DEMO
+9,24,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,4,General,Dresses,Dresses,SYNTHETIC_DEMO
+31,37,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+4,58,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+27,40,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+25,53,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+28,62,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+43,38,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,0,5,General,Bottoms,Jeans,SYNTHETIC_DEMO
+33,69,Beautiful design,"Gorgeous beige colour, exactly like the photo. Very comfortable to wear all day.",5,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+53,43,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,0,General,Jackets,Outerwear,SYNTHETIC_DEMO
+56,21,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+25,49,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+51,27,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+41,62,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+7,41,Beautiful design,"Gorgeous pastel pink colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+4,47,Beautiful design,"Gorgeous burgundy colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+35,68,Love it,The jeans fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+19,43,Love it,The jeans fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+10,46,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+29,54,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+5,52,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,4,General,Jackets,Outerwear,SYNTHETIC_DEMO
+26,34,It's okay,The top is fine but nothing special. Sizing runs a bit large.,3,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+2,45,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+51,44,Disappointed,The jeans runs small and the fit is unflattering. I will return it.,2,0,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+58,53,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,4,General,Tops,Knits,SYNTHETIC_DEMO
+31,24,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+49,62,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+59,58,Beautiful design,"Gorgeous white colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+8,69,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+16,57,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,0,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+36,53,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+44,38,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+34,31,Love it,The top fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+27,60,Beautiful design,"Gorgeous navy colour, exactly like the photo. Very comfortable to wear all day.",5,1,4,General,Bottoms,Jeans,SYNTHETIC_DEMO
+48,28,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,0,General,Accessories,Accessories,SYNTHETIC_DEMO
+2,29,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+56,21,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+16,59,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+31,55,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,4,General,Bottoms,Pants,SYNTHETIC_DEMO
+60,48,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,4,General,Tops,Sweaters,SYNTHETIC_DEMO
+4,30,Great quality,"Well made knit sweater, the stitching is neat and it washed well. Worth the price.",5,1,4,General,Tops,Sweaters,SYNTHETIC_DEMO
+24,40,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,0,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+9,26,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+26,55,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+54,34,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+7,44,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+19,28,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+33,40,Beautiful design,"Gorgeous beige colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+46,56,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+55,42,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+23,56,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+57,66,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,0,General,Dresses,Dresses,SYNTHETIC_DEMO
+1,33,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+15,31,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+23,19,It's okay,The trousers is fine but nothing special. Sizing runs a bit large.,3,1,4,General,Bottoms,Pants,SYNTHETIC_DEMO
+49,34,Great quality,"Well made dress, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+18,63,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+55,43,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+30,68,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+41,34,Disappointed,The dress runs small and the fit is unflattering. I will return it.,2,0,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+3,27,Beautiful design,"Gorgeous pastel pink colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+22,64,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,3,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+15,52,It's okay,The trousers is fine but nothing special. Sizing runs a bit large.,3,0,3,General,Bottoms,Pants,SYNTHETIC_DEMO
+54,55,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,3,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+15,45,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,3,General,Bottoms,Pants,SYNTHETIC_DEMO
+1,69,Love it,The dress fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+29,50,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+28,62,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,0,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+12,24,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,0,General,Tops,Sweaters,SYNTHETIC_DEMO
+14,62,Love it,The skirt fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+18,58,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,5,General,Tops,Knits,SYNTHETIC_DEMO
+60,51,Beautiful design,"Gorgeous denim blue colour, exactly like the photo. Very comfortable to wear all day.",5,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+20,63,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+56,39,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+60,31,Disappointed,The knit sweater runs small and the fit is unflattering. I will return it.,2,0,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+29,42,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+41,54,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Dresses,Dresses,SYNTHETIC_DEMO
+53,47,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+40,47,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+43,61,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,0,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+12,21,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,6,General,Tops,Sweaters,SYNTHETIC_DEMO
+26,27,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+54,28,Very nice,"Nice skirt, true to size. The material is a little thin but overall I am happy.",4,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+13,18,It's okay,The coat is fine but nothing special. Sizing runs a bit large.,3,0,4,General,Jackets,Outerwear,SYNTHETIC_DEMO
+24,29,Great quality,"Well made scarf, the stitching is neat and it washed well. Worth the price.",5,1,0,General,Accessories,Accessories,SYNTHETIC_DEMO
+7,40,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+19,25,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+17,57,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+39,28,It's okay,The trousers is fine but nothing special. Sizing runs a bit large.,3,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+38,54,Very nice,"Nice skirt, true to size. The material is a little thin but overall I am happy.",4,1,0,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+39,53,Love it,The trousers fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+33,18,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Dresses,Dresses,SYNTHETIC_DEMO
+29,69,Beautiful design,"Gorgeous black colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+51,46,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+49,63,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+60,33,Good buy,Comfortable and stylish. The denim blue shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+42,39,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Tops,Knits,SYNTHETIC_DEMO
+42,69,It's okay,The top is fine but nothing special. Sizing runs a bit large.,3,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+3,24,Returned,"Terrible fit, the seams came apart after one wash. Very poor quality jeans.",1,0,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+48,66,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+3,62,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+26,40,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+24,58,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+16,60,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+6,49,Very nice,"Nice skirt, true to size. The material is a little thin but overall I am happy.",4,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+52,21,Beautiful design,"Gorgeous navy colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+31,31,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+47,31,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+16,35,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+21,48,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+13,19,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+56,19,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+22,21,Beautiful design,"Gorgeous pastel pink colour, exactly like the photo. Very comfortable to wear all day.",5,1,4,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+10,45,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+40,51,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+2,59,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+5,52,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,6,General,Jackets,Outerwear,SYNTHETIC_DEMO
+43,25,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+42,67,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+60,53,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,0,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+51,42,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,0,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+25,28,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+41,44,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+29,68,Beautiful design,"Gorgeous black colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+25,58,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+37,53,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,0,General,Jackets,Outerwear,SYNTHETIC_DEMO
+50,24,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+39,32,Love it,The trousers fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+24,25,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+5,62,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+6,44,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,3,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+36,28,Disappointed,The knit sweater runs small and the fit is unflattering. I will return it.,2,0,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+27,48,Love it,The jeans fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Bottoms,Jeans,SYNTHETIC_DEMO
+35,64,Great quality,"Well made jeans, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+22,35,Beautiful design,"Gorgeous pastel pink colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+7,51,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+60,31,Beautiful design,"Gorgeous denim blue colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+60,55,Good buy,Comfortable and stylish. The denim blue shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+48,54,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+15,59,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+8,56,Beautiful design,"Gorgeous beige colour, exactly like the photo. Very comfortable to wear all day.",5,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+40,47,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+53,55,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+17,51,Very nice,"Nice dress, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Dresses,Dresses,SYNTHETIC_DEMO
+10,20,It's okay,The top is fine but nothing special. Sizing runs a bit large.,3,0,5,General,Tops,Knits,SYNTHETIC_DEMO
+40,32,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+45,30,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+43,47,It's okay,The jeans is fine but nothing special. Sizing runs a bit large.,3,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+15,34,Love it,The trousers fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,0,General,Bottoms,Pants,SYNTHETIC_DEMO
+38,60,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,3,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+5,28,Beautiful design,"Gorgeous olive colour, exactly like the photo. Very comfortable to wear all day.",5,1,4,General,Jackets,Outerwear,SYNTHETIC_DEMO
+48,28,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+20,23,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+20,67,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+29,57,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+40,53,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+40,28,Love it,The scarf fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+52,43,Beautiful design,"Gorgeous navy colour, exactly like the photo. Very comfortable to wear all day.",5,1,5,General,Tops,Sweaters,SYNTHETIC_DEMO
+37,40,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+7,21,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+3,27,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+11,39,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Bottoms,Jeans,SYNTHETIC_DEMO
+15,29,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+33,20,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+33,26,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,1,General,Dresses,Dresses,SYNTHETIC_DEMO
+18,20,Beautiful design,"Gorgeous black colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+22,41,Love it,The skirt fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+24,23,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+21,39,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Jackets,Outerwear,SYNTHETIC_DEMO
+52,44,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+48,57,Very nice,"Nice scarf, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+8,18,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,4,General,Accessories,Accessories,SYNTHETIC_DEMO
+42,49,Good buy,Comfortable and stylish. The burgundy shade is slightly darker than pictured.,4,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+50,53,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+51,66,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Bottoms,Jeans,SYNTHETIC_DEMO
+2,60,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+47,50,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,1,General,Bottoms,Pants,SYNTHETIC_DEMO
+16,48,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+3,68,Good buy,Comfortable and stylish. The pastel pink shade is slightly darker than pictured.,4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+40,36,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,0,0,General,Accessories,Accessories,SYNTHETIC_DEMO
+53,29,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+45,34,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+51,22,Very nice,"Nice jeans, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+7,39,Very nice,"Nice trousers, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+20,66,Disappointed,The knit sweater runs small and the fit is unflattering. I will return it.,2,0,0,General,Tops,Sweaters,SYNTHETIC_DEMO
+53,34,Beautiful design,"Gorgeous beige colour, exactly like the photo. Very comfortable to wear all day.",5,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+45,55,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+45,30,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,0,General,Jackets,Outerwear,SYNTHETIC_DEMO
+12,45,Good buy,Comfortable and stylish. The beige shade is slightly darker than pictured.,4,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+15,24,Great quality,"Well made trousers, the stitching is neat and it washed well. Worth the price.",5,1,0,General,Bottoms,Pants,SYNTHETIC_DEMO
+52,64,Very nice,"Nice knit sweater, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+10,23,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+59,31,Good buy,Comfortable and stylish. The white shade is slightly darker than pictured.,4,1,1,General,Bottoms,Jeans,SYNTHETIC_DEMO
+18,51,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+2,21,Love it,The top fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+54,25,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,0,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+58,33,Beautiful design,"Gorgeous navy colour, exactly like the photo. Very comfortable to wear all day.",5,1,0,General,Tops,Knits,SYNTHETIC_DEMO
+30,63,It's okay,The skirt is fine but nothing special. Sizing runs a bit large.,3,1,2,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+6,28,Very nice,"Nice skirt, true to size. The material is a little thin but overall I am happy.",4,1,3,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+20,48,It's okay,The knit sweater is fine but nothing special. Sizing runs a bit large.,3,1,0,General,Tops,Sweaters,SYNTHETIC_DEMO
+38,47,Beautiful design,"Gorgeous white colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+7,69,Love it,The trousers fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Bottoms,Pants,SYNTHETIC_DEMO
+28,60,Great quality,"Well made knit sweater, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+24,41,It's okay,The scarf is fine but nothing special. Sizing runs a bit large.,3,0,2,General,Accessories,Accessories,SYNTHETIC_DEMO
+46,51,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,1,General Petite,Bottoms,Skirts,SYNTHETIC_DEMO
+53,31,Poor fabric,Material feels cheap and see-through. Expected better quality at this price.,2,0,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+3,63,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,4,General,Bottoms,Jeans,SYNTHETIC_DEMO
+45,57,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,2,General,Jackets,Outerwear,SYNTHETIC_DEMO
+58,23,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,0,2,General,Tops,Knits,SYNTHETIC_DEMO
+45,46,Love it,The coat fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,4,General,Jackets,Outerwear,SYNTHETIC_DEMO
+52,22,Good buy,Comfortable and stylish. The navy shade is slightly darker than pictured.,4,1,3,General,Tops,Sweaters,SYNTHETIC_DEMO
+10,19,Very nice,"Nice top, true to size. The material is a little thin but overall I am happy.",4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+60,40,Beautiful design,"Gorgeous denim blue colour, exactly like the photo. Very comfortable to wear all day.",5,1,1,General,Tops,Sweaters,SYNTHETIC_DEMO
+18,24,Mixed feelings,Design is pretty but the fabric wrinkles easily. Not sure it was worth the price.,3,1,2,General,Tops,Knits,SYNTHETIC_DEMO
+24,50,Great quality,"Well made scarf, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Accessories,Accessories,SYNTHETIC_DEMO
+21,65,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+37,30,It's okay,The coat is fine but nothing special. Sizing runs a bit large.,3,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+17,63,Good buy,Comfortable and stylish. The olive shade is slightly darker than pictured.,4,1,0,General,Dresses,Dresses,SYNTHETIC_DEMO
+21,48,Great quality,"Well made coat, the stitching is neat and it washed well. Worth the price.",5,1,1,General,Jackets,Outerwear,SYNTHETIC_DEMO
+42,24,Great quality,"Well made top, the stitching is neat and it washed well. Worth the price.",5,1,3,General,Tops,Knits,SYNTHETIC_DEMO
+40,65,Great quality,"Well made scarf, the stitching is neat and it washed well. Worth the price.",5,1,3,General,Accessories,Accessories,SYNTHETIC_DEMO
+18,19,Good buy,Comfortable and stylish. The black shade is slightly darker than pictured.,4,1,1,General,Tops,Knits,SYNTHETIC_DEMO
+5,67,Very nice,"Nice coat, true to size. The material is a little thin but overall I am happy.",4,1,3,General,Jackets,Outerwear,SYNTHETIC_DEMO
+36,48,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO
+36,29,Love it,The knit sweater fits perfectly and the fabric feels soft. I got compliments the first day.,5,1,2,General,Tops,Sweaters,SYNTHETIC_DEMO

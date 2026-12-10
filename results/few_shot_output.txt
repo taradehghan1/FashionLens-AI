@@ -1,0 +1,103 @@
+# Few-Shot - model gemini-3.5-flash-lite
+
+
+## Q1 (run 1) - Which clothing categories and products performed best, and how did category performance change between the two most recent years?
+
+Trend: Strongest revenue performance in Jeans and Outerwear.
+Evidence: Jeans generated the highest revenue at $227,504.49 (19.5% share), followed by Outerwear at $210,610.98 (18.1% share).
+Interpretation: High-ticket or high-demand foundational wardrobe staples are driving the bulk of financial returns.
+Recommendation: Prioritize stock allocation and marketing for top-performing revenue drivers.
+Limitation: Revenue share does not account for margin variations across categories.
+
+Trend: Tops and Accessories led in total units sold.
+Evidence: Tops recorded 4,807 units and Accessories recorded 3,739 units.
+Interpretation: High unit volume indicates strong customer appetite for frequent, accessible purchases.
+Recommendation: Maintain high inventory depth for fast-moving items in these categories.
+Limitation: High unit sales do not automatically translate to higher profit margins.
+
+Trend: Significant year-over-year revenue growth in Accessories.
+Evidence: Accessories revenue grew by 21.3% from 2024 to 2025.
+Interpretation: Consumers are increasingly investing in complementary add-ons and lower-ticket items.
+Recommendation: Expand the accessories lineup to capture growing momentum.
+Limitation: Growth rate is based on a shorter two-year comparative window.
+
+Trend: Contraction in Trousers and Jeans performance year-over-year.
+Evidence: Trousers declined by 9.3% and Jeans declined by 0.6% between 2024 and 2025.
+Interpretation: Bottoms category demand may be cooling or shifting toward alternative styles.
+Recommendation: Review assortment mix and consider updating trouser styles to spark renewed interest.
+Limitation: External macro trends influencing bottom-wear preferences require further investigation.
+
+
+## Q2 (run 1) - What do customers prefer and complain about, and how does performance differ between Spring/Summer and Autumn/Winter?
+
+Trend: Strong customer preference for casual and comfortable everyday wear.
+Evidence: Casual style leads sales with 5,597 units sold and 287,958.08 in revenue (24.7% share).
+Interpretation: Consumers prioritize comfort and versatility in their regular wardrobe choices.
+Recommendation: Maintain deep inventory levels for core casual apparel lines.
+Limitation: Broad category definitions make it difficult to identify specific sub-trends within casual wear without finer segmentation.
+
+Trend: High customer satisfaction and sales volume for Tops.
+Evidence: Tops generated 4,807 units sold with a high average rating of 4.21.
+Interpretation: Tops represent a reliable, well-received product category with strong market fit.
+Recommendation: Focus marketing efforts and promotional bundles around top-performing tops.
+Limitation: Ratings do not capture specific qualitative feedback on why tops perform so well.
+
+Trend: Customer dissatisfaction concentrated in Jeans and Dresses.
+Evidence: Jeans and Dresses have the lowest average product ratings at 3.74 and 3.80 respectively, and skirts/jeans feature prominently in the bottom-performing products (e.g., White Casual Skirt rated 3.48).
+Interpretation: Fit, quality, or styling issues in these specific categories may be driving customer complaints and lowering overall satisfaction.
+Recommendation: Conduct a comprehensive quality and fit audit for the jeans and dresses collections.
+Limitation: Quantitative review scores lack detailed text explanations for low ratings.
+
+Trend: Seasonal polarization in category performance between Spring/Summer and Autumn/Winter.
+Evidence: Outerwear is heavily skewed toward Autumn/Winter at 72.6% revenue share, while Dresses generate 62.8% of their revenue during Spring/Summer.
+Interpretation: Seasonal weather shifts strongly dictate consumer purchasing habits for core wardrobe staples.
+Recommendation: Implement an agile inventory restocking schedule to shift capital between weather-dependent lines dynamically.
+Limitation: Unpredictable seasonal climate shifts may disrupt traditional calendar-based inventory transitions.
+
+Trend: Rapid growth in Minimalist style and Accessories.
+Evidence: Minimalist style grew 28.2% year-over-year in revenue, and Accessories grew 21.3%.
+Interpretation: Clean aesthetics and accessory additions are seeing an acceleration in consumer interest.
+Recommendation: Increase capital allocation toward minimalist designs and versatile accessory lines.
+Limitation: Growth rates reflect past performance and may not sustain linear progression in future quarters.
+
+
+## Q3 (run 1) - Based on the data and the industry document, what should the retailer prioritise for its next Autumn/Winter collection?
+
+Trend: Strong seasonal demand for Outerwear in Autumn/Winter.
+Evidence: Outerwear generates 72.6% of its revenue during the Autumn/Winter season and grew by 10.2% year-over-year.
+Interpretation: Consumers heavily prioritize cold-weather coats and jackets during colder months, supporting strong seasonal profitability.
+Recommendation: Prioritize expanding and stocking Outerwear products for the next Autumn/Winter collection.
+Limitation: Macroeconomic cost pressures on raw materials like synthetic fibers could impact outerwear profit margins.
+
+Trend: High customer demand and growth for Minimalist style.
+Evidence: Minimalist style grew 28.2% year-over-year and represents $218,414.95 in revenue with a high 4.11 average rating.
+Interpretation: Minimalist designs are experiencing rapid market expansion and strong consumer approval.
+Recommendation: Focus assortment planning on Minimalist style apparel for upcoming collections.
+Limitation: Consumer preferences can shift quickly, requiring ongoing monitoring of style trend velocity.
+
+Trend: Surge in popularity and sales for Burgundy color items.
+Evidence: Burgundy sales surged by 37.4% year-over-year, reaching $76,062.70 in 2025.
+Interpretation: Burgundy is rapidly gaining consumer traction as a standout color preference.
+Recommendation: Incorporate Burgundy heavily into the upcoming Autumn/Winter color palette.
+Limitation: High historical growth rates may normalize as market saturation approaches.
+
+Trend: Strong performance and growth in Accessories.
+Evidence: Accessories revenue grew by 21.3% year-over-year, alongside a strong customer rating of 4.15.
+Interpretation: Accessories represent a high-growth, high-satisfaction category that drives incremental revenue.
+Recommendation: Expand the accessories range to capture additional consumer spending.
+Limitation: Accessory margins can be sensitive to shipping and input material cost fluctuations.
+
+
+## Q4 (run 1) - What was our market share compared with Zara in Turkey in 2025, and which colours will be the best sellers in 2028?
+
+Trend: Market share tracking regarding specific international competitors.
+Evidence: The provided sales and review dataset contains synthetic internal metrics for the brand, but does not track external market share data or competitors such as Zara specifically in Turkey.
+Interpretation: Direct comparative market share figures against Zara in Turkey cannot be derived from the available internal sales data.
+Recommendation: Integrate external market research reports or regional retail intelligence feeds to evaluate competitive standing in Turkey.
+Limitation: External competitor data and geographic breakdowns for Turkey are absent from the current dataset.
+
+Trend: Future color demand forecasting for 2028.
+Evidence: Historical sales data covers only the 2024 to 2025 period (e.g., Olive and Beige lead current units sold, while Burgundy shows strong 37.4% YoY growth).
+Interpretation: Existing sales trends indicate current top performers, but do not extend far enough forward to reliably predict best-selling colors for 2028.
+Recommendation: Establish long-term trend forecasting models and predictive analytics to project color preferences multiple years ahead.
+Limitation: Forecasting color demand for 2028 exceeds the timeframe of the verified 2024–2025 sales records.
